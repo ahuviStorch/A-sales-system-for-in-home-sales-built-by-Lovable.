@@ -1,0 +1,6 @@
+/*
+ * Legacy duplicate of src/styles.css, created by a renamed download.
+ * Kept empty on purpose: nothing imports it, and keeping the colour tokens in one
+ * file avoids drift if Tailwind ever picks this one up.
+ * Safe to delete.
+ */
